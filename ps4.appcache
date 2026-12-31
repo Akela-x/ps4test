@@ -54,11 +54,11 @@ ran/1404/js/rpc_worker.js
 ran/1404/js/stages/01_fire_bh.js
 ran/1404/js/stages/02_hen_def.js
 
-# 1405 mansoor0x/exlpo fork (FW 14.05)
-ran/1405/index.html
-ran/1405/f.ttf
-ran/1405/rpc_worker.js
-ran/1405/netlify-hud.js
+# exlpo (FW 14.05)
+ran/exlpo/index.html
+ran/exlpo/f.ttf
+ran/exlpo/rpc_worker.js
+ran/exlpo/netlify-hud.js
 
 NETWORK:
 *
